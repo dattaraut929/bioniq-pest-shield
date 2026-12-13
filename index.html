@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIONIQ Pest Shield Services | Mosquito Mesh, Pigeon Nets & Non-Chemical Pest Control in Mumbai</title>
+    <!-- Meta SEO -->
+    <meta name="description" content="BIONIQ Pest Shield Services offers eco-friendly non-chemical pest control, balcony pigeon netting, window mosquito mesh, and pest proofing in Mumbai, Thane, Navi Mumbai.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            forest: '#005A36',
+                            leaf: '#4CAF50',
+                            navy: '#0F2C59',
+                            lightBg: '#F8FAFC',
+                            accentRed: '#DC2626'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-brand {
+            background: linear-gradient(135deg, #0F2C59 0%, #005A36 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #005A36 0%, #4CAF50 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .shadow-glow {
+            box-shadow: 0 10px 25px -5px rgba(0, 90, 54, 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-brand-leaf selection:text-white pb-16 md:pb-0">
+
+    <div class="bg-brand-navy text-white text-xs md:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-mx-auto flex flex-col md:flex-row justify-between items-center gap-2 container mx-auto">
+            <div class="flex items-center gap-4 text-slate-200">
+                <span><i class="fa-solid fa-location-dot text-brand-leaf mr-1"></i> Serving Mumbai, Navi Mumbai, Thane & MMR</span>
+                <span class="hidden lg:inline"><i class="fa-solid fa-shield-cat text-brand-leaf mr-1"></i> 100% Non-Chemical Options</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+919082038938" class="hover:text-brand-leaf transition"><i class="fa-solid fa-phone mr-1"></i> +91 9082038938</a>
+                <a href="mailto:Bioniqpestshieldservices@gmail.com" class="hover:text-brand-leaf transition hidden sm:inline"><i class="fa-solid fa-envelope mr-1"></i> Bioniqpestshieldservices@gmail.com</a>
+                <a href="https://www.facebook.com/share/19JUwdsXps/" target="_blank" rel="noopener" class="hover:text-brand-leaf transition"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-navy to-brand-forest flex items-center justify-center text-white text-2xl font-bold shadow-md group-hover:scale-105 transition">
+                        <i class="fa-solid fa-shield-halved text-brand-leaf"></i>
+                    </div>
+                    <div>
+                        <div class="text-xl font-extrabold tracking-tight text-brand-navy leading-none">BIONIQ</div>
+                        <div class="text-[10px] font-bold tracking-wider text-brand-forest uppercase">Pest Shield Services</div>
+                        <div class="text-[9px] text-slate-500 font-medium italic">Protecting Your Space. Naturally.</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden lg:flex items-center gap-8 font-semibold text-slate-700 text-sm">
+                    <a href="#home" class="hover:text-brand-forest transition">Home</a>
+                    <a href="#services" class="hover:text-brand-forest transition">All Services</a>
+                    <a href="#pigeon-nets" class="hover:text-brand-forest transition">Pigeon Nets</a>
+                    <a href="#mosquito-mesh" class="hover:text-brand-forest transition">Mosquito Mesh</a>
+                    <a href="#pest-proofing" class="hover:text-brand-forest transition">Pest Proofing</a>
+                    <a href="#why-us" class="hover:text-brand-forest transition">Why BIONIQ</a>
+                    <a href="#contact" class="hover:text-brand-forest transition">Contact Us</a>
+                </nav>
+
+                <!-- Desktop Header CTA -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://wa.me/919082038938?text=Hi%20BIONIQ%20Team,%20I%20want%20a%20free%20inspection%20and%20quote." target="_blank" class="p-2.5 rounded-full bg-emerald-100 text-emerald-700 hover:bg-emerald-200 transition" title="WhatsApp Us">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                    </a>
+                    <button onclick="openBookingModal()" class="bg-brand-forest hover:bg-brand-navy text-white px-5 py-2.5 rounded-xl font-semibold text-sm shadow-md hover:shadow-lg transition flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>Book Inspection</span>
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
+            <a href="#home" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium">Home</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium">All Services</a>
+            <a href="#pigeon-nets" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium">Pigeon & Bird Control</a>
+            <a href="#mosquito-mesh" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium">Mosquito Mesh Solutions</a>
+            <a href="#pest-proofing" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium">Pest Proofing & Barrier</a>
+            <a href="#why-us" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium">Why BIONIQ</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium">Contact Us</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <a href="tel:+919082038938" class="w-full bg-brand-navy text-white text-center py-2.5 rounded-xl font-semibold">
+                    <i class="fa-solid fa-phone mr-2"></i> Call +91 9082038938
+                </a>
+                <button onclick="openBookingModal(); toggleMobileMenu();" class="w-full bg-brand-forest text-white py-2.5 rounded-xl font-semibold">
+                    Get Free Quote
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="relative bg-gradient-to-b from-slate-100 via-emerald-50/30 to-slate-50 py-12 md:py-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Left Text -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-emerald-100 border border-emerald-300 text-brand-forest text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full">
+                        <i class="fa-solid fa-leaf text-brand-leaf"></i>
+                        <span>Safer Spaces • Happier Living</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl font-extrabold text-brand-navy leading-tight">
+                        100% Eco-Friendly <br>
+                        <span class="text-gradient">Mosquito Mesh & Pest Shield</span> Services
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0">
+                        Protect your family from Dengue, Malaria, and pests with non-chemical solutions, heavy-duty window/door mosquito meshes, and balcony pigeon netting across <strong class="text-slate-800">Mumbai, Navi Mumbai & Thane</strong>.
+                    </p>
+
+                    <!-- Trust Chips -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+                        <div class="flex items-center gap-2 bg-white p-3 rounded-xl shadow-sm border border-slate-200/80">
+                            <i class="fa-solid fa-baby text-brand-forest text-lg"></i>
+                            <span class="text-xs font-semibold text-slate-700">Kid & Pet Safe</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white p-3 rounded-xl shadow-sm border border-slate-200/80">
+                            <i class="fa-solid fa-ban-smoke text-brand-forest text-lg"></i>
+                            <span class="text-xs font-semibold text-slate-700">Non-Chemical</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white p-3 rounded-xl shadow-sm border border-slate-200/80">
+                            <i class="fa-solid fa-screwdriver-wrench text-brand-forest text-lg"></i>
+                            <span class="text-xs font-semibold text-slate-700">Expert Fitting</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white p-3 rounded-xl shadow-sm border border-slate-200/80">
+                            <i class="fa-solid fa-shield-heart text-brand-forest text-lg"></i>
+                            <span class="text-xs font-semibold text-slate-700">After Support</span>
+                        </div>
+                    </div>
+
+                    <!-- Direct Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="tel:+919082038938" class="w-full sm:w-auto bg-brand-navy hover:bg-slate-800 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-phone-volume text-brand-leaf text-lg"></i>
+                            <span>Call +91 9082038938</span>
+                        </a>
+                        <a href="https://wa.me/919082038938?text=Hi%20BIONIQ%20Team,%20I%20am%20looking%20for%20mosquito%20mesh/pigeon%20net%20service." target="_blank" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>WhatsApp Us</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Right Form Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-6 sm:p-8 relative">
+                        <div class="absolute -top-3 right-6 bg-brand-forest text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                            Instant Callback
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-navy mb-1">Get Free Inspection Quote</h3>
+                        <p class="text-xs text-slate-500 mb-6">Enter your details for a quick price estimate & site survey</p>
+
+                        <form id="hero-lead-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Your Full Name *</label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="fa-regular fa-user"></i></span>
+                                    <input type="text" required placeholder="e.g. Rahul Sharma" class="w-full pl-9 pr-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-brand-forest focus:border-brand-forest text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Phone / WhatsApp Number *</label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="fa-solid fa-phone text-xs"></i></span>
+                                    <input type="tel" required placeholder="10-digit mobile number" pattern="[0-9]{10}" class="w-full pl-9 pr-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-brand-forest focus:border-brand-forest text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Service Needed *</label>
+                                <select required class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-brand-forest focus:border-brand-forest text-sm text-slate-700">
+                                    <option value="">Select Service Required</option>
+                                    <option value="Full Property Pest Inspection">Property Inspection</option>
+                                    <option value="Invisible Grill">Invisible Grill</option>
+                                    <option value="Pigeon Net Installation">Pigeon Net Installation (Balcony)</option>
+                                    <option value="Bird Spikes & Control">Bird Spike & Control</option>
+                                    <option value="Mosquito Mesh">Mosquito Mesh (Doors, Balcony & Ventilators)</option>
+                                    <option value="Non-Chemical Rodent Control">Rodent Prevention</option>
+                                    <option value="Window Mesh">Window Mesh</option>
+                                    <option value="Pest Proofing & Sealing">Pest Proofing & Door/Drain Sealing</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Your Area / Location *</label>
+                                <input type="text" required placeholder="e.g. Andheri East, Thane West, Vashi" class="w-full px-3 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-brand-forest focus:border-brand-forest text-sm">
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-forest hover:bg-brand-navy text-white font-bold py-3.5 rounded-xl shadow-md transition flex items-center justify-center gap-2">
+                                <span>Request Free Site Visit</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                            <p class="text-[10px] text-center text-slate-400">Zero booking fee • Prompt response guaranteed</p>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-16 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-xs font-bold text-brand-forest uppercase tracking-widest mb-2">Non-Chemical Work</h2>
+                <h3 class="text-3xl font-extrabold text-brand-navy">Our Non-Chemical Pest Shield Services</h3>
+                <p class="text-slate-600 text-sm mt-2">Comprehensive, safe pest management tailored for apartments, villas, and commercial premises.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Service 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-forest transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div class="text-brand-forest text-2xl font-bold"><i class="fa-solid fa-clipboard-check"></i></div>
+                        <span class="text-xs font-extrabold text-slate-300">01</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-brand-navy">Property Pest Inspection</h4>
+                    <p class="text-xs text-slate-500">Detailed site surveys for apartments, villas, and commercial premises.</p>
+                    <button onclick="requestSpecificQuote('Property Inspection')" class="text-xs font-bold text-brand-forest hover:text-brand-navy flex items-center gap-1">Book Inspection <i class="fa-solid fa-chevron-right text-[10px]"></i></button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-forest transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div class="text-brand-forest text-2xl font-bold"><i class="fa-solid fa-grip-lines-vertical"></i></div>
+                        <span class="text-xs font-extrabold text-slate-300">02</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-brand-navy">Invisible Grill</h4>
+                    <p class="text-xs text-slate-500">Near-invisible safety grills for balconies and windows that keep kids and pets safe without blocking the view.</p>
+                    <button onclick="requestSpecificQuote('Invisible Grill')" class="text-xs font-bold text-brand-forest hover:text-brand-navy flex items-center gap-1">Book Inspection <i class="fa-solid fa-chevron-right text-[10px]"></i></button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-forest transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div class="text-brand-forest text-2xl font-bold"><i class="fa-solid fa-dove"></i></div>
+                        <span class="text-xs font-extrabold text-slate-300">03</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-brand-navy">Pigeon Net Installation</h4>
+                    <p class="text-xs text-slate-500">UV-stabilized balcony pigeon netting with stainless steel fittings.</p>
+                    <button onclick="requestSpecificQuote('Pigeon Net Installation')" class="text-xs font-bold text-brand-forest hover:text-brand-navy flex items-center gap-1">Book Inspection <i class="fa-solid fa-chevron-right text-[10px]"></i></button>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-forest transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div class="text-brand-forest text-2xl font-bold"><i class="fa-solid fa-feather-pointed"></i></div>
+                        <span class="text-xs font-extrabold text-slate-300">04</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-brand-navy">Bird Spikes & Control</h4>
+                    <p class="text-xs text-slate-500">Polycarbonate and SS bird spikes for ledges, parapets, windows, and AC units.</p>
+                    <button onclick="requestSpecificQuote('Bird Spikes & Control')" class="text-xs font-bold text-brand-forest hover:text-brand-navy flex items-center gap-1">Book Inspection <i class="fa-solid fa-chevron-right text-[10px]"></i></button>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-forest transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div class="text-brand-forest text-2xl font-bold"><i class="fa-solid fa-locust"></i></div>
+                        <span class="text-xs font-extrabold text-slate-300">05</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-brand-navy">Mosquito Mesh (Doors, Balcony & Ventilators)</h4>
+                    <p class="text-xs text-slate-500">Sliding, pleated, and hinged door screens, balcony enclosures, and ventilator meshes.</p>
+                    <button onclick="requestSpecificQuote('Mosquito Mesh')" class="text-xs font-bold text-brand-forest hover:text-brand-navy flex items-center gap-1">Book Inspection <i class="fa-solid fa-chevron-right text-[10px]"></i></button>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-forest transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div class="text-brand-forest text-2xl font-bold"><i class="fa-solid fa-rodent"></i></div>
+                        <span class="text-xs font-extrabold text-slate-300">06</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-brand-navy">Non-Chemical Rodent Prevention</h4>
+                    <p class="text-xs text-slate-500">Mechanical traps, inspection, exclusion sealing, and rat management without poison.</p>
+                    <button onclick="requestSpecificQuote('Rodent Control')" class="text-xs font-bold text-brand-forest hover:text-brand-navy flex items-center gap-1">Book Inspection <i class="fa-solid fa-chevron-right text-[10px]"></i></button>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-forest transition space-y-3">
+                    <div class="flex items-center justify-between">
+                        <div class="text-brand-forest text-2xl font-bold"><i class="fa-solid fa-window-maximize"></i></div>
+                        <span class="text-xs font-extrabold text-slate-300">07</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-brand-navy">Window Mesh</h4>
+                    <p class="text-xs text-slate-500">Custom openable, magnetic, and velcro mosquito screens for UPVC, aluminium, and wooden windows.</p>
+                    <button onclick="requestSpecificQuote('Window Mesh')" class="text-xs font-bold text-brand-forest hover:text-brand-navy flex items-center gap-1">Book Inspection <i class="fa-solid fa-chevron-right text-[10px]"></i></button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="pigeon-nets" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="bg-blue-100 text-brand-navy text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Bird Control Solutions</span>
+                    <h2 class="text-3xl font-extrabold text-brand-navy leading-tight">
+                        Effective Pigeon Nets & Bird Spikes for Balconies
+                    </h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Reclaim your balcony and outdoor areas from bird droppings, nests, and noise. BIONIQ provides high-density, UV-stabilized translucent nylon netting and durable spikes that keep birds away safely without harming them.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="text-brand-forest text-xl font-bold mb-1"><i class="fa-solid fa-dove mr-2"></i>Balcony Pigeon Nets</div>
+                            <p class="text-xs text-slate-500">Garware quality UV-stabilized garware nets with stainless steel hook attachments.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="text-brand-forest text-xl font-bold mb-1"><i class="fa-solid fa-ruler-combined mr-2"></i>Bird Spikes</div>
+                            <p class="text-xs text-slate-500">Polycarbonate & SS spikes for window ledges, parapets, and AC outdoor units.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 flex flex-wrap gap-4">
+                        <button onclick="requestSpecificQuote('Pigeon Net Installation')" class="bg-brand-forest hover:bg-brand-navy text-white font-bold px-6 py-3 rounded-xl transition text-sm">
+                            Get Pigeon Net Quote
+                        </button>
+                        <a href="https://wa.me/919082038938?text=Hi%20BIONIQ,%20I%20need%20Pigeon%20Netting%20quote%20for%20my%20balcony." target="_blank" class="bg-emerald-100 text-emerald-800 hover:bg-emerald-200 font-bold px-6 py-3 rounded-xl transition text-sm flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>WhatsApp Photos for Quote</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-lg space-y-4">
+                        <h3 class="text-lg font-bold text-brand-navy border-b pb-3">Why BIONIQ Bird Protection?</h3>
+                        
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-emerald-100 text-brand-forest flex items-center justify-center font-bold flex-shrink-0">1</div>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">Translucent & Aesthetic</h4>
+                                <p class="text-xs text-slate-500">Nearly invisible from a distance, maintaining the original look of your apartment facade.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-emerald-100 text-brand-forest flex items-center justify-center font-bold flex-shrink-0">2</div>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">Zero Maintenance & UV-Resistant</h4>
+                                <p class="text-xs text-slate-500">Will not rot, shrink, or degrade under harsh Mumbai sunlight and monsoon heavy rains.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-emerald-100 text-brand-forest flex items-center justify-center font-bold flex-shrink-0">3</div>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">Humane & Eco-Friendly</h4>
+                                <p class="text-xs text-slate-500">Prevents pigeons from entering without causing physical harm or injury to the birds.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-brand-navy text-white py-10 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="space-y-3 text-center lg:text-left">
+                    <span class="bg-red-600 text-white text-xs font-extrabold uppercase px-3 py-1 rounded-md tracking-wider">Health Alert</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold">Stop Mosquitoes, Stop Mosquito-Borne Diseases</h2>
+                    <p class="text-slate-300 max-w-2xl text-sm">
+                        Protect your household from dangerous vector diseases like <strong class="text-white underline decoration-brand-leaf">Dengue, Malaria, Chikungunya, Zika Virus, and Filariasis</strong> using non-chemical physical barrier meshes.
+                    </p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-4">
+                    <span class="bg-slate-800 border border-slate-700 px-3 py-2 rounded-lg text-xs font-bold text-red-400 flex items-center gap-1.5"><i class="fa-solid fa-triangle-exclamation"></i> Dengue Barrier</span>
+                    <span class="bg-slate-800 border border-slate-700 px-3 py-2 rounded-lg text-xs font-bold text-red-400 flex items-center gap-1.5"><i class="fa-solid fa-mosquito"></i> Malaria Safe</span>
+                    <span class="bg-slate-800 border border-slate-700 px-3 py-2 rounded-lg text-xs font-bold text-red-400 flex items-center gap-1.5"><i class="fa-solid fa-ban"></i> Zika Shield</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mosquito-mesh" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-xs font-bold text-brand-forest uppercase tracking-widest mb-2">Core Specialty</h2>
+                <h3 class="text-3xl font-extrabold text-brand-navy">Premium Mosquito Mesh Solutions</h3>
+                <p class="text-slate-600 text-sm mt-2">Durable, rust-free, clear-view meshes that keep vectors out while allowing maximum fresh airflow into your living spaces.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-lg transition">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-brand-forest flex items-center justify-center text-xl font-bold mb-4">
+                            <i class="fa-solid fa-window-maximize"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-brand-navy mb-2">Window Mosquito Mesh</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Velcro mesh, magnetic frame, and openable aluminum frame meshes customized for UPVC, aluminum, and wooden windows.
+                        </p>
+                        <ul class="text-xs text-slate-700 space-y-1.5 mb-6">
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> High-visibility fiberglass & SS mesh</li>
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> Easy to clean & remove</li>
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> Weather & rust-proof</li>
+                        </ul>
+                    </div>
+                    <button onclick="requestSpecificQuote('Window Mosquito Mesh')" class="w-full bg-slate-900 hover:bg-brand-forest text-white text-xs font-bold py-2.5 rounded-xl transition">
+                        Enquire for Windows
+                    </button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-lg transition">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-brand-forest flex items-center justify-center text-xl font-bold mb-4">
+                            <i class="fa-solid fa-door-open"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-brand-navy mb-2">Door Mosquito Mesh</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Hinged mesh doors, sliding screen doors, and pleated retractable barriers designed for high-traffic entryways.
+                        </p>
+                        <ul class="text-xs text-slate-700 space-y-1.5 mb-6">
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> Heavy-duty aluminum frames</li>
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> Smooth sliding/pleated mechanism</li>
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> Pet-resistant mesh options</li>
+                        </ul>
+                    </div>
+                    <button onclick="requestSpecificQuote('Door Mosquito Mesh')" class="w-full bg-slate-900 hover:bg-brand-forest text-white text-xs font-bold py-2.5 rounded-xl transition">
+                        Enquire for Doors
+                    </button>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-lg transition">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-brand-forest flex items-center justify-center text-xl font-bold mb-4">
+                            <i class="fa-solid fa-house-chimney-window"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-brand-navy mb-2">Balcony Mesh Enclosures</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Full balcony screening using SS 304 wire mesh and heavy track frames to block insects without compromising skyline views.
+                        </p>
+                        <ul class="text-xs text-slate-700 space-y-1.5 mb-6">
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> 100% Rust-free SS 304 wire</li>
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> High wind resistance</li>
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> Maintains ventilation</li>
+                        </ul>
+                    </div>
+                    <button onclick="requestSpecificQuote('Balcony Mosquito Mesh')" class="w-full bg-slate-900 hover:bg-brand-forest text-white text-xs font-bold py-2.5 rounded-xl transition">
+                        Enquire for Balcony
+                    </button>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-lg transition">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-brand-forest flex items-center justify-center text-xl font-bold mb-4">
+                            <i class="fa-solid fa-fan"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-brand-navy mb-2">Ventilator & Exhaust Mesh</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Custom cut, tightly sealed mesh frames specifically engineered for bathroom ventilators and kitchen exhaust points.
+                        </p>
+                        <ul class="text-xs text-slate-700 space-y-1.5 mb-6">
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> Blocks micro insects</li>
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> Custom-fitted frames</li>
+                            <li><i class="fa-solid fa-check text-brand-leaf mr-1.5"></i> Easy cleaning access</li>
+                        </ul>
+                    </div>
+                    <button onclick="requestSpecificQuote('Ventilator Mesh')" class="w-full bg-slate-900 hover:bg-brand-forest text-white text-xs font-bold py-2.5 rounded-xl transition">
+                        Enquire for Ventilators
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="pest-proofing" class="py-16 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-xs font-bold text-brand-forest uppercase tracking-widest mb-2">Exclusion & Barrier Solutions</h2>
+                <h3 class="text-3xl font-extrabold text-brand-navy">Structural Pest Proofing Services</h3>
+                <p class="text-slate-600 text-sm mt-2">Stop pests before they enter. We seal physical gap entry points across doors, windows, and drainage lines.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                    <div class="w-10 h-10 rounded-lg bg-brand-navy text-white flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-door-closed"></i>
+                    </div>
+                    <h4 class="text-base font-bold text-slate-800">Door Gap Sealing & Sweeps</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">Heavy-duty aluminum & brush sweeps installed at the bottom of main entrance doors to block crawling insects and rodents.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                    <div class="w-10 h-10 rounded-lg bg-brand-navy text-white flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-faucet-drip"></i>
+                    </div>
+                    <h4 class="text-base font-bold text-slate-800">Drain Mesh & Trap Covers</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">Specialized stainless steel anti-cockroach drain traps for bathroom and kitchen floor outlets to block pest entry via plumbing lines.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+                    <div class="w-10 h-10 rounded-lg bg-brand-navy text-white flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-border-all"></i>
+                    </div>
+                    <h4 class="text-base font-bold text-slate-800">Perimeter & Window Sealing</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">Precision silicone and foam sealing around window frames, wall penetrations, and AC duct openings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="bg-emerald-100 text-brand-forest text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">The BIONIQ Advantage</span>
+                    <h2 class="text-3xl font-extrabold text-brand-navy leading-tight">Why Hundreds of Mumbai Families Trust Us</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        We blend physical exclusion barriers with non-chemical methods to guarantee long-lasting pest defense without putting your family or pets at chemical risk.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-brand-leaf text-xl"></i>
+                            <span class="text-sm font-semibold text-slate-800">Premium Quality Stainless Steel & Fiberglass Mesh</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-brand-leaf text-xl"></i>
+                            <span class="text-sm font-semibold text-slate-800">Expert Technicians with Perfect Fitting & Neat Finish</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-brand-leaf text-xl"></i>
+                            <span class="text-sm font-semibold text-slate-800">Transparent & Affordable Pricing — Best Price Guaranteed</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-brand-leaf text-xl"></i>
+                            <span class="text-sm font-semibold text-slate-800">Dedicated After Sales Support ("Hum Hamesha Aapke Sath")</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                    <h3 class="text-xl font-bold text-brand-navy mb-6 text-center">Service Coverage Area Across Mumbai Region</h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-center">
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700">South Mumbai</div>
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700">Western Suburbs</div>
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700">Central Suburbs</div>
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700">Thane & Ghodbunder</div>
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700">Navi Mumbai & Vashi</div>
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700">Kalyan & Dombivli</div>
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700">Mira Road & Bhayandar</div>
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700">Panvel & Kharghar</div>
+                        <div class="bg-white p-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700">Nearby Areas</div>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <a href="tel:+919082038938" class="inline-flex items-center gap-2 text-brand-forest font-bold text-sm hover:underline">
+                            <i class="fa-solid fa-headset"></i> Check Service Availability in Your Pin Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gradient-brand text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            <h2 class="text-2xl sm:text-4xl font-extrabold">Ready to Make Your Home Mosquito & Pest Free?</h2>
+            <p class="text-slate-200 max-w-xl mx-auto text-sm sm:text-base">
+                Book a free site inspection today. Our expert team will measure your windows, doors, or balcony and provide an instant custom quote.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="tel:+919082038938" class="bg-brand-leaf hover:bg-emerald-600 text-white font-bold px-8 py-3.5 rounded-xl transition shadow-lg flex items-center gap-2 text-sm">
+                    <i class="fa-solid fa-phone"></i> Call +91 9082038938
+                </a>
+                <button onclick="openBookingModal()" class="bg-white text-brand-navy hover:bg-slate-100 font-bold px-8 py-3.5 rounded-xl transition shadow-lg text-sm">
+                    Book Free Inspection
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                
+                <!-- Col 1 -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-brand-forest flex items-center justify-center text-white text-xl font-bold">
+                            <i class="fa-solid fa-shield-halved text-brand-leaf"></i>
+                        </div>
+                        <div>
+                            <div class="text-lg font-extrabold text-white leading-none">BIONIQ</div>
+                            <div class="text-[9px] font-bold text-brand-leaf uppercase">Pest Shield Services</div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Safeguarding homes and families with durable mosquito meshes, pigeon nets, and non-chemical pest proofing solutions.
+                    </p>
+                    <div class="flex items-center gap-3 text-slate-300">
+                        <a href="https://www.facebook.com/share/19JUwdsXps/" target="_blank" rel="noopener" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand-forest transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/919082038938" target="_blank" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-emerald-600 transition">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2 -->
+                <div>
+                    <h4 class="text-sm font-bold text-white mb-4 uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#services" class="hover:text-white transition">All Services</a></li>
+                        <li><a href="#pigeon-nets" class="hover:text-white transition">Balcony Pigeon Nets</a></li>
+                        <li><a href="#mosquito-mesh" class="hover:text-white transition">Mosquito Mesh Solutions</a></li>
+                        <li><a href="#pest-proofing" class="hover:text-white transition">Pest Proofing & Barrier</a></li>
+                        <li><a href="#why-us" class="hover:text-white transition">Why Choose BIONIQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3 -->
+                <div>
+                    <h4 class="text-sm font-bold text-white mb-4 uppercase tracking-wider">Services</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#services" class="hover:text-white transition">Property Pest Inspection</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Invisible Grill</a></li>
+                        <li><a href="#pigeon-nets" class="hover:text-white transition">Pigeon Net Installation</a></li>
+                        <li><a href="#pigeon-nets" class="hover:text-white transition">Bird Spikes & Control</a></li>
+                        <li><a href="#mosquito-mesh" class="hover:text-white transition">Mosquito Mesh</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Non-Chemical Rodent Prevention</a></li>
+                        <li><a href="#mosquito-mesh" class="hover:text-white transition">Window Mesh</a></li>
+                        <li><a href="#pest-proofing" class="hover:text-white transition">Door Gap & Drain Mesh Sealing</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4 -->
+                <div>
+                    <h4 class="text-sm font-bold text-white mb-4 uppercase tracking-wider">Contact Info</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-phone text-brand-leaf mt-0.5"></i>
+                            <a href="tel:+919082038938" class="hover:text-white transition">+91 9082038938</a>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-envelope text-brand-leaf mt-0.5"></i>
+                            <a href="mailto:Bioniqpestshieldservices@gmail.com" class="hover:text-white transition break-all">Bioniqpestshieldservices@gmail.com</a>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-location-dot text-brand-leaf mt-0.5"></i>
+                            <span>Serving Mumbai, Navi Mumbai, Thane & MMR Regions</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 border-t border-slate-800 text-center text-xs text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>© <span id="current-year"></span> BIONIQ Pest Shield Services. All rights reserved.</p>
+                <p>Designed for GitHub Pages Hosting</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-200 py-2 px-3 lg:hidden shadow-lg">
+        <div class="grid grid-cols-3 gap-2">
+            <a href="tel:+919082038938" class="bg-brand-navy text-white py-2.5 rounded-xl font-bold text-xs flex flex-col items-center justify-center gap-0.5">
+                <i class="fa-solid fa-phone text-sm text-brand-leaf"></i>
+                <span>Call Now</span>
+            </a>
+            <a href="https://wa.me/919082038938?text=Hi%20BIONIQ%20Team,%20I%20want%20to%20enquire%20about%20your%20services." target="_blank" class="bg-emerald-600 text-white py-2.5 rounded-xl font-bold text-xs flex flex-col items-center justify-center gap-0.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>WhatsApp</span>
+            </a>
+            <button onclick="openBookingModal()" class="bg-brand-forest text-white py-2.5 rounded-xl font-bold text-xs flex flex-col items-center justify-center gap-0.5">
+                <i class="fa-regular fa-calendar-check text-sm"></i>
+                <span>Book Free</span>
+            </button>
+        </div>
+    </div>
+
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 relative shadow-2xl border border-slate-200">
+            <button onclick="closeBookingModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <h3 class="text-xl font-bold text-brand-navy mb-1" id="modal-title">Book Free Home Inspection</h3>
+            <p class="text-xs text-slate-500 mb-4">Our representative will call you back within 15 minutes.</p>
+
+            <form onsubmit="handleModalSubmit(event)" class="space-y-3">
+                <input type="hidden" id="modal-service-hidden" value="General Inspection">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Your Name *</label>
+                    <input type="text" required placeholder="Full Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Mobile Number *</label>
+                    <input type="tel" required placeholder="10-Digit Mobile" pattern="[0-9]{10}" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Area / Location *</label>
+                    <input type="text" required placeholder="e.g. Thane, Andheri, Vashi" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+                </div>
+                <button type="submit" class="w-full bg-brand-forest text-white font-bold py-3 rounded-xl shadow transition text-sm">
+                    Confirm Free Booking
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        function openBookingModal() {
+            document.getElementById('booking-modal').classList.remove('hidden');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('booking-modal').classList.add('hidden');
+        }
+
+        function requestSpecificQuote(serviceName) {
+            document.getElementById('modal-title').textContent = 'Get Quote: ' + serviceName;
+            document.getElementById('modal-service-hidden').value = serviceName;
+            openBookingModal();
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert('Thank you for contacting BIONIQ Pest Shield Services! Our team will call you shortly at +91 9082038938.');
+            event.target.reset();
+        }
+
+        function handleModalSubmit(event) {
+            event.preventDefault();
+            const service = document.getElementById('modal-service-hidden').value;
+            alert('Your inspection request for ' + service + ' has been received! BIONIQ representative will contact you soon.');
+            closeBookingModal();
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>
